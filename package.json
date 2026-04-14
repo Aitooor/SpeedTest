@@ -1,0 +1,32 @@
+{
+  "name": "modern-speedtest",
+  "version": "1.0.0",
+  "description": "A modern speed test application that detects ISP and stores results locally.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "speedtest",
+    "ISP",
+    "Next.js",
+    "performance"
+  ],
+  "author": "Aitooor",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "next": "^16.2.3",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.3",
+    "typescript": "^6.0.2"
+  }
+}
